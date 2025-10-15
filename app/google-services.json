@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "553606420357",
+    "project_id": "smarttutor-21682",
+    "storage_bucket": "smarttutor-21682.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:553606420357:android:1b566893b693e3ada816ec",
+        "android_client_info": {
+          "package_name": "com.example.smarttutor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAY08I_If1n8ZogR0RsEtpUKfInHcGu-9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
